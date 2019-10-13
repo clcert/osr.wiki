@@ -36,3 +36,7 @@ El archivo de configuración de OSR posee actualmente las siguientes propiedades
   * **notifylevel**: Nivel de notificación. Si es 0 se mandan mensajes por todo tipo de notificaciones.
 * **models**: Configuraciones relacionadas con la creación y el uso de los modelos.
 * **remote**: Lista que contienecConfiguraciones relacionadas con conexiones remotas a servidores.
+
+# Creación de base de datos
+
+Se puede usar el comando `osr init` para crear la base de datos y los usuarios lectores y escritores.
