@@ -22,5 +22,17 @@ El archivo de configuración de OSR posee actualmente las siguientes propiedades
   * **home**: Carpeta raíz donde el sistema guardará todas sus configuraciones y archivos.
   * **keys**: Carpeta dentro de `home` en que se guardarán las llaves usadas para conexiones remotas.
   * **logs**: Carpeta dentro de `home` donde se guardan los logs del sistema.
-  * **logs**: Carpeta dentro de `home` donde se guardan los logs del sistema.
-  * **logs**: Carpeta dentro de `home` donde se guardan los logs del sistema.
+  * **queries**: Carpeta dentro de `home` donde se guardan las consultas de bases de datos recurrentes.
+  * **scripts**: Carpeta dentro de `home` donde se guardan los scripts enviados a dispositivos remotos.
+  * **tasks**: Carpeta dentro de `home` donde se guardan las definiciones de las tareas.
+* **mailer**: Definiciones de configuración del sistema de notificaciones a través de correo electrónico
+  * **credentials**: Credenciales SMTP usadas para enviar las notificaciones.
+     * **email**: Correo usado como remitente.
+     * **name**: Nombre usado como remitente.
+     * **username**: Nombre de usuario para identificarse en servidor SMTP.
+     * **password**: Contraseña de la cuenta SMTP.
+     * **server**: FQDN usado como servidor.
+     * **port**: Puerto usado en el servidor.
+  * **notifylevel**: Nivel de notificación. Si es 0 se mandan mensajes por todo tipo de notificaciones.
+* **models**: Configuraciones relacionadas con la creación y el uso de los modelos.
+* **remote**: Lista que contienecConfiguraciones relacionadas con conexiones remotas a servidores.
