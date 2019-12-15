@@ -1,8 +1,7 @@
 ### Instalación
 * [Cómo instalar](https://github.com/clcert/osr/wiki/C%C3%B3mo-Instalar)
 * [Cómo configurar](https://github.com/clcert/osr/wiki/C%C3%B3mo-Configurar)
-  * [El archivo de Configuración](https://github.com/clcert/osr/wiki/Archivo-de-Configuración)
-* [Primer Uso](https://github.com/clcert/osr/wiki/Primer-Uso)
+* [El archivo de Configuración](https://github.com/clcert/osr/wiki/Archivo-de-Configuración)
 ### [Componentes del Sistema](https://github.com/clcert/osr/wiki/Componetes-del-Sistema)
 * [Modelos](https://github.com/clcert/osr/wiki/Modelos)
 * [Procesos](https://github.com/clcert/osr/wiki/Procesos)
