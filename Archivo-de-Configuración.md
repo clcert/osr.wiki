@@ -1,13 +1,3 @@
-Para inicializar el OSR, luego de haber clonado el código, se necesita crear un **archivo de configuración** en alguna de las siguientes carpetas:
-
-* `/etc/osr`
-* `/home/<usuario>/.osr/`
-* `[directorio-actual]/`
-
-El archivo de configuración debe llamarse *config*, pero puede estar en cualquier formato aceptado por [Viper](https://github.com/spf13/viper). En el repositorio hay un archivo de configuración de ejemplo, denominado `config.sample.yml`.
-
-
-# Archivo de Configuración
 
 El archivo de configuración de OSR posee actualmente las siguientes propiedades:
 
