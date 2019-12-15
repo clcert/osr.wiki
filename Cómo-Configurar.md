@@ -2,8 +2,14 @@ Actualmente, OSR está configurado para usar solamente una base de datos de tipo
 
 # Inicializar el Archivo de Configuración
 
-`osr initdb`
+El archivo de configuración guarda información sobre el funcionamiento del sistema. Suele estar guardado en  `/etc/osr/config.yaml` o en `$HOME/.osr/config.yaml`.
+
+Para inicializar el archivo de configuración, se debe usar `osr initdb`, comando que permite crear las bases de datos y los usuarios del sistema OSR. El comando pedirá interactivamente el ingreso de datos del usuario `root` de la base de datos Postgresql, para lo que creará dos tipos de usuarios:
+* El usuario `osr_writer` es un usuario usado por los procesos de importación, el cual tiene permisos de lectura y escritura sobre todas las tablas del sistema.
+* El usuario `osr_reader` es un usuario usado por los procesos que no requieren escribir en la base de datos (como `osr query`).
 
 # Inicializar tablas en base de datos
 
 Para inicializar las tablas en la base de datos, se ejecuta el comando `osr models createdb`. Esto creará las bases de datos declaradas en los modelos y los índices correspondientes.
+
+** Importante: Debido a un bug de implementación, los permisos a `osr_reader` sobre las tablas nuevas no son concedidos de manera automática, por lo que hay que concederlos a cada tabla luego de su creación.**
