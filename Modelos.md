@@ -20,7 +20,7 @@ Los modelos existentes a la fecha son:
   * **[Entrada de Reporte](https://github.com/clcert/osr/wiki/Report-Entry)**: Almacenamiento de datos de malware recibidos.
   * **[Tipo de Reporte](https://github.com/clcert/osr/wiki/Report-Type)**: Lista con los tipos de reporte de malware soportados.
   * **[Servicio](https://github.com/clcert/osr/wiki/Service)**: Lista de software monitoreado por el sistema
-  * **[Versiones de Servici](https://github.com/clcert/osr/wiki/Service-Version)**: Lista de versiones histórica para cada software monitoreado por el sistema.
+  * **[Versiones de Servicio](https://github.com/clcert/osr/wiki/Service-Version)**: Lista de versiones histórica para cada software monitoreado por el sistema.
   * **[Fuente](https://github.com/clcert/osr/wiki/Source)**: Lista de fuentes que proveen datos al sistema
   * **[ASN de Subred](https://github.com/clcert/osr/wiki/Subnet-ASN)**: Tabla que asocia una ASN a cada subred monitoreada.
   * **[Contacto para Subred](https://github.com/clcert/osr/wiki/Subnet-Contact)**: Tabla que asocia un contacto a cada subred monitoreada.
