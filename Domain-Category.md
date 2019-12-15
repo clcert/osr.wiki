@@ -23,3 +23,16 @@ func createDomainCategories(db *pg.DB) error {
 	return nil
 }
 ```
+
+La estructura usada para almacenar las categorías es la siguiente:
+
+```go
+
+// This structure defines a category for a internet domain.
+type DomainCategory struct {
+	Slug        string `sql:",pk,type:varchar(255)"` // Numerical name of the category
+	Name        string `sql:",type:varchar(255)"` // name of the category
+	Description string // Short of the category
+}
+
+```
