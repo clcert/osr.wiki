@@ -20,7 +20,7 @@
   * [Entrada de Reporte](https://github.com/clcert/osr/wiki/Report-Entry)
   * [Tipo de Reporte](https://github.com/clcert/osr/wiki/Report-Type)
   * [Servicio](https://github.com/clcert/osr/wiki/Service)
-  * [Versiones de Servici](https://github.com/clcert/osr/wiki/Service-Version)
+  * [Versiones de Servicio](https://github.com/clcert/osr/wiki/Service-Version)
   * [Fuente](https://github.com/clcert/osr/wiki/Source)
   * [ASN de Subred](https://github.com/clcert/osr/wiki/Subnet-ASN)
   * [Contacto para Subred](https://github.com/clcert/osr/wiki/Subnet-Contact)
