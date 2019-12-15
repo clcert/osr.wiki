@@ -1,1 +1,0 @@
-Tanto en el primer uso como cada vez que se cree un nuevo modelo, se tienen que inicializar las tablas y los indices de los modelos registrados. Esto se hace ejecutando el comando `osr models createdb`. En caso que las tablas ya existan, este comando no hace nada.
