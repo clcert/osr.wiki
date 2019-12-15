@@ -1,19 +1,19 @@
 ### Instalación
-* Cómo instalar
-* Cómo configurar
-* Primer Uso
-### Componentes del Sistema
-* Entradas
-  * HTTP
-  * Comandos Remotos
-  * SFTP
-* Salidas
-  * Base de Datos
-  * CSV Remoto
-* Procesos
-  * De importación
-  * De transformación
-### Herramientas de Apoyo
-* Consultas
-* Copia Remota
-* Gráficos
+* [Cómo instalar](https://github.com/clcert/osr/wiki/C%C3%B3mo-Instalar)
+* [Cómo configurar]()
+* [Primer Uso]()
+### [Componentes del Sistema]()
+* [Entradas]()
+  * [HTTP]()
+  * [Comandos Remotos]()
+  * [SFTP]()
+* [Salidas]()
+  * [Base de Datos]()
+  * [CSV Remoto]()
+* [Procesos]()
+  * [De importación]()
+  * [De transformación]()
+### [Herramientas de Apoyo]()
+* [Consultas]()
+* [Copia Remota]()
+* [Gráficos]()
