@@ -2,7 +2,7 @@ Actualmente, OSR está configurado para usar solamente una base de datos de tipo
 
 # Inicializar el Archivo de Configuración
 
-El archivo de configuración guarda información sobre el funcionamiento del sistema. Este archivo debiese de estar en alguna de las siguientes rutas:
+El [archivo de configuración](https://github.com/clcert/osr/wiki/Archivo-de-Configuraci%C3%B3n) guarda información sobre el funcionamiento del sistema. Este archivo debiese de estar en alguna de las siguientes rutas:
 
 * `/etc/osr`
 * `/home/<usuario>/.osr/`
