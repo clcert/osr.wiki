@@ -38,3 +38,6 @@ El archivo de configuración de OSR posee actualmente las siguientes propiedades
         * **server**: FQDN usado por el servidor SMTP.
         * **username**: Usuario usado por el servidor SMTP.
     * **emails**: Lista con los correos a los cuales se enviarán notificaciones.
+* **models**: Corresponde a configuración específica para cada modelo registrado. Cada elemento en esta sección del archivo de configuración tiene como llave el nombre del modelo en minúsculas, y como valor una estructura con los siguientes campos:
+    * ** BeforeCreate**: Corresponde a una lista de `queries` a ejecutar antes de la creación del modelo. Cada `query` de la lista tiene el mismo formato de los `queryConfig` vistos en los archivos de tareas, con los campos `path` y `whitelist`.
+    * ** BeforeCreate**: Corresponde a una lista de `queries` a ejecutar después de la creación del modelo. Cada `query` de la lista tiene el mismo formato de los `queryConfig` vistos en los archivos de tareas, con los campos `path` y `whitelist`.
