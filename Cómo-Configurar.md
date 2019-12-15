@@ -2,7 +2,13 @@ Actualmente, OSR está configurado para usar solamente una base de datos de tipo
 
 # Inicializar el Archivo de Configuración
 
-El archivo de configuración guarda información sobre el funcionamiento del sistema. Suele estar guardado en  `/etc/osr/config.yaml` o en `$HOME/.osr/config.yaml`.
+El archivo de configuración guarda información sobre el funcionamiento del sistema. Este archivo debiese de estar en alguna de las siguientes rutas:
+
+* `/etc/osr`
+* `/home/<usuario>/.osr/`
+* `[directorio-actual]/`
+
+El archivo de configuración debe llamarse *config*, pero puede estar en cualquier formato aceptado por [Viper](https://github.com/spf13/viper).
 
 Para inicializar el archivo de configuración, se debe usar `osr initdb`, comando que permite crear las bases de datos y los usuarios del sistema OSR. El comando pedirá interactivamente el ingreso de datos del usuario `root` de la base de datos Postgresql, para lo que creará dos tipos de usuarios:
 * El usuario `osr_writer` es un usuario usado por los procesos de importación, el cual tiene permisos de lectura y escritura sobre todas las tablas del sistema.
