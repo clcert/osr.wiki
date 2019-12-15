@@ -14,8 +14,12 @@ Para inicializar el archivo de configuración, se debe usar `osr initdb`, comand
 * El usuario `osr_writer` es un usuario usado por los procesos de importación, el cual tiene permisos de lectura y escritura sobre todas las tablas del sistema.
 * El usuario `osr_reader` es un usuario usado por los procesos que no requieren escribir en la base de datos (como `osr query`).
 
-# Inicializar tablas en base de datos
+# Inicializar base de datos
 
-Para inicializar las tablas en la base de datos, se ejecuta el comando `osr models createdb`. Esto creará las bases de datos declaradas en los modelos y los índices correspondientes.
+Para inicializar la base de datos, se ejecuta el comando `osr models createdb`. Esto creará las bases de datos declaradas en los modelos y los índices correspondientes.
 
 ** Importante: Debido a un bug de implementación, los permisos a `osr_reader` sobre las tablas nuevas no son concedidos de manera automática, por lo que hay que concederlos a cada tabla luego de su creación.**
+
+# Crear Tablas de Modelos
+
+Tanto en el primer uso como cada vez que se cree un nuevo modelo, se tienen que inicializar las tablas y los indices de los modelos registrados. Esto se hace ejecutando el comando `osr models createdb`. En caso que las tablas ya existan, este comando no hace nada.
