@@ -1,1 +1,5 @@
-Detalle de procesos implementados
+Los _procesos_ del sistema OSR corresponden a conjuntos de instrucciones que operan sobre una o más entradas de datos enviando nueva información por una o más salidas de ellos.
+
+El sistema OSR no distingue entre tipos de procesos en su implementación, pero para su facilidad de uso, éstos se agruparon en tres conjuntos:
+ * **[Procesos de Importación](https://github.com/clcert/osr/wiki/De-Importaci%C3%B3n)**: Son los procesos que reciben de entrada fuentes de datos de escaneo y poseen como salida asignada una o más conexiones a bases de datos usada para almacenar la información de los escaneos.
+* **[Procesos de Transformación](https://github.com/clcert/osr/wiki/De-Transformación)**: Son procesos que reciben de entrada datos de la misma base de datos, y poseen como salida otros modelos de la base de datos o archivos CSV.
