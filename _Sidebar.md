@@ -50,6 +50,7 @@
 * [Salidas](https://github.com/clcert/osr/wiki/Salidas)
   * [Base de Datos](https://github.com/clcert/osr/wiki/Base-de-Datos)
   * [CSV Remoto](https://github.com/clcert/osr/wiki/CSV-Remoto)
+* [Logs](https://github.com/clcert/osr/wiki/Logs)
 ### [Herramientas de Apoyo](https://github.com/clcert/osr/wiki/Herramientas-de-Apoyo)
 * [Consultas](https://github.com/clcert/osr/wiki/Consultas)
 * [Copia Remota](https://github.com/clcert/osr/wiki/Copia-Remota)
