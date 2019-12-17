@@ -31,3 +31,31 @@ Los campos de la estructura representan lo siguiente:
 * `DefaultSourceID`: En caso que el archivo de configuración de la tarea no explicite la fuente del proceso, se usará este ID.
 * `Execute`: Método que recibe un contexto que es el que se ejecuta al ejecutar el proceso.
 * `NumSources` y `NumSavers`: Número requerido de entradas o salidas para el sistema.
+
+## Registro de Procesos
+
+Para registrar un proceso, es necesario crear una instancia de la estructura `Process` en `tasks/registered`. Esto se suele hacer creando un archivo en la carpeta de categoría correspondiente, y luego creando un archivo con el nombre del proveedor en caso de no existir. Finalmente, se agrega la siguiente línea al `init` de este archivo.
+
+```go
+	tasks.Registered.Register(
+		&tasks.Process{
+			Name:            "Process",
+			Command:         "category/name",
+			Description:     "Process Description",
+			DefaultSourceID: models.CLCERT,
+			Execute:         processPkg.Execute,
+			NumSources:      1,
+			NumSavers:       1,
+		},
+	)
+```
+
+En caso de haber creado un nuevo módulo (carpeta), se debe agregar como import forzado al archivo `tasks/registered/root.go`. Esta es la definición actual:
+
+```go
+import (
+	_ "github.com/clcert/osr/tasks/registered/exporter"
+	_ "github.com/clcert/osr/tasks/registered/importer"
+	_ "github.com/clcert/osr/tasks/registered/transform"
+)
+```
