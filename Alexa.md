@@ -2,8 +2,6 @@
 
 ## Rutina de Rankings
 
-`osr task import/alexa-rankings [-p tld:cl,ar,bo]`
-
 Esta empresa entrega de forma semanal un ranking del millón de dominios más visitados. El cual se puede descargar desde [este enlace]('http://s3.amazonaws.com/alexa-static/top-1m.csv.zip).
 
 La metodología de obtención de estos dominios es a través de estadísticas de uso de personas que tienen la extensión de navegador de Alexa instalada en sus computadores.
