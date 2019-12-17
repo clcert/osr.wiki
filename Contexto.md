@@ -19,4 +19,4 @@ type Context struct {
 * **Sources**: Lista de entradas definidas en esta instancia de ejecución del proceso.
 * **Savers**: Lista de salidas definidas en esta instancia de ejecución del proceso.
 * **Params**: Lista de parámetros definidos al ejecutar este proceso
-* **Log*: Referencia al `log` asociado a este proceso. 
+* **Log**: Referencia al `log` asociado a este proceso. 
