@@ -39,6 +39,8 @@
      * [Reportes Malware Fuente \#2](https://github.com/clcert/osr/wiki/Reportes-Malware-Fuente-#2)
   * [De transformación](https://github.com/clcert/osr/wiki/De-Transformaci%C3%B3n)
      * [Comparación de IPs](https://github.com/clcert/osr/wiki/Comparación-IPs)
+  * [De Ejecución]((https://github.com/clcert/osr/wiki/De-Ejecuci%C3%B3n)
+     * [Comparación de IPs](https://github.com/clcert/osr/wiki/Escaneo_DNS_Chileno)
   * [Contexto del Proceso](https://github.com/clcert/osr/wiki/Contexto)
 * [Tareas](https://github.com/clcert/osr/wiki/Tareas)
 * [Entradas](https://github.com/clcert/osr/wiki/Entradas)
